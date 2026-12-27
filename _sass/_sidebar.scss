@@ -15,10 +15,12 @@
 
    
   @media screen and (min-width: $sidebar-screen-min-width) {
-    height: 100vh;
-    overflow-y: hidden;               // Add scrollbar if the sidebar is too long
-    position: absolute;
-    padding-top: $masthead-height;
+    height: auto;
+    overflow-y: visible;
+    position: -webkit-sticky;
+    position: sticky;
+    top: calc(#{$masthead-height} + 1.5em);
+    padding-top: 0;
   }
 
   @include breakpoint($large) {
