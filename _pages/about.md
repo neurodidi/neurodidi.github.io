@@ -12,9 +12,19 @@ redirect_from:
 **Psychology × Computational Modeling × NeuroAI**  
 Caracas, Venezuela · `dramsaran [at] ucab [dot] edu [dot] ve`
 
-I study how computational and mathematical methods—machine learning, dynamical systems, topology, and graph theory—uncover patterns in cognitive and neural phenomena. My secondary work focuses on Explainable AI (XAI), AI ethics, and building first-principles ML education in the era of generative AI.
+Hi, Didi here. I am a young aspiring scientist from Venezuela. I have a background in Psychology and I am currently pursuing an M.Sc. in Engineering. I teach AI, and hope to do more research in NeuroAI, Computational Neuroscience and Memory.
 
-Currently, I am an M.Sc. student in [**Systems Modeling and Simulation**](https://sites.google.com/ula.ve/ingenieria-pgmsim/inicio?authuser=0) at [Universidad de Los Andes (ULA)](https://www.ula.ve/) and a **University Professor** teaching Machine Learning (`INFO-02020`) at [Universidad Católica Andrés Bello (UCAB)](https://www.ucab.edu.ve/)'s [School of Computing Engineering](https://ingenieria.ucab.edu.ve/informatica/).
+- **Current roles:**
+  - M.Sc. student in [**Systems Modeling and Simulation**](https://sites.google.com/ula.ve/ingenieria-pgmsim/inicio?authuser=0) at [Universidad de Los Andes (ULA)](https://www.ula.ve/).
+  - **University Professor** teaching Machine Learning (`INFO-02020`) at [Universidad Católica Andrés Bello (UCAB)](https://www.ucab.edu.ve/)'s [School of Software Engineering](https://ingenieria.ucab.edu.ve/informatica/).
+- **Primary research:** How computational and mathematical methods—machine learning, dynamical systems, topology, and graph theory—uncover patterns in cognitive and neural phenomena.
+- **Secondary focus:** Explainable AI (XAI), AI ethics, and building first-principles ML education in the era of generative AI.
+
+Feel free to reach out for collaborations, questions, or if you just want to chat!
+
+xoxo,
+didi
+<br>
 
 ---
 <br>
