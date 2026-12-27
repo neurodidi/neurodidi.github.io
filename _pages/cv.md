@@ -78,7 +78,7 @@ redirect_from:
   <div class="cv-section__body">
     <div class="cv-item">
       <div class="cv-item__header">
-        <span class="cv-item__title"><a href="{{ base_path }}/courses/ethics-in-ai/">Professor — CI-XXXXX: Ethics in Artificial Intelligence</a></span>
+        <span class="cv-item__title"><a href="{{ base_path }}/teaching/ethics-in-ai/">Professor — CI-XXXXX: Ethics in Artificial Intelligence</a></span>
         <span class="cv-item__date">Expected: Jan 2027</span>
       </div>
       <div class="cv-item__sub">Universidad Simón Bolívar (USB), School of Computer Engineering · Caracas, Venezuela</div>
@@ -90,7 +90,7 @@ redirect_from:
     </div>
     <div class="cv-item">
       <div class="cv-item__header">
-        <span class="cv-item__title"><a href="{{ base_path }}/courses/ai-machine-learning/">Professor — INFO-02020: Artificial Intelligence: Machine Learning</a></span>
+        <span class="cv-item__title"><a href="{{ base_path }}/teaching/ai-machine-learning/">Professor — INFO-02020: Artificial Intelligence: Machine Learning</a></span>
         <span class="cv-item__date">Mar 2026 – Present</span>
       </div>
       <div class="cv-item__sub">UCAB, School of Computing Engineering · Caracas, Venezuela</div>
@@ -101,7 +101,7 @@ redirect_from:
     </div>
     <div class="cv-item">
       <div class="cv-item__header">
-        <span class="cv-item__title"><a href="{{ base_path }}/courses/statistics-ta/">Teaching Assistant — Statistics</a></span>
+        <span class="cv-item__title"><a href="{{ base_path }}/teaching/statistics-ta/">Teaching Assistant — Statistics</a></span>
         <span class="cv-item__date">Feb 2020 – Feb 2021</span>
       </div>
       <div class="cv-item__sub">UCAB · Caracas, Venezuela</div>

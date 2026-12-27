@@ -7,18 +7,16 @@ redirect_from:
   - /about.html
 ---
 
-BSc in Psychology at [UCAB](https://www.ucab.edu.ve/)'s School of Psychology.
+# Didi Ramsaran Chin
 
-AI/ML professor at UCAB's [School of Computing Engineering](https://ingenieria.ucab.edu.ve/informatica/).
+**Psychology × Computational Modeling × NeuroAI**  
+Caracas, Venezuela · `dramsaran [at] ucab [dot] edu [dot] ve`
 
-MSc Student in Systems Modelling and Simulation at the [Centre for Modelling and Simulation](https://sites.google.com/ula.ve/ingenieria-pgmsim/inicio?authuser=0) of ([ULA](https://www.ula.ve))
+I study how computational and mathematical methods—machine learning, dynamical systems, topology, and graph theory—uncover patterns in cognitive and neural phenomena. My secondary work focuses on Explainable AI (XAI), AI ethics, and building first-principles ML education in the era of generative AI.
 
-Interested in computational cognitive neuroscience, computational psychiatry and NeuroAI of (episodic) memory. Open to collaborations outside my research interests upon discussion.
+Currently, I am an M.Sc. student in **Systems Modeling and Simulation** at Universidad de Los Andes (ULA) and a **University Professor** teaching Machine Learning (`INFO-02020`) at Universidad Católica Andrés Bello (UCAB).
 
-Feel free to contact me to collaborate or connect.
-<br>
-<br>
-<br>
+---
 <br>
 Consider having a look at my IG account :)
 <behold-widget feed-id="1bLv142fbVIlfmHJXGac"></behold-widget>

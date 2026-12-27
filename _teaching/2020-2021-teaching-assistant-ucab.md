@@ -2,7 +2,7 @@
 title: "Teaching Assistantships — Statistics (Ayudante de Cátedra)"
 collection: teaching
 type: "Teaching assistantship (Feb 2020 – Feb 2021)"
-permalink: /courses/statistics-ta/
+permalink: /teaching/statistics-ta/
 venue: "Universidad Católica Andrés Bello (UCAB)"
 date: 2020-10-01
 location: "Caracas, Venezuela"

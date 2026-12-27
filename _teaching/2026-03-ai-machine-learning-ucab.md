@@ -2,7 +2,7 @@
 title: "INFO-02020: Artificial Intelligence: Machine Learning (Inteligencia Artificial: Aprendizaje Automático)"
 collection: teaching
 type: "Undergraduate course (Mar 2026 – Present)"
-permalink: /courses/ai-machine-learning/
+permalink: /teaching/ai-machine-learning/
 venue: "Universidad Católica Andrés Bello (UCAB), School of Computing Engineering (Escuela de Ingeniería Informática)"
 date: 2026-03-01
 location: "Caracas, Venezuela"

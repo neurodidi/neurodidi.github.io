@@ -2,7 +2,7 @@
 title: "CI-XXXXX: Ethics in Artificial Intelligence (Ética en la Inteligencia Artificial)"
 collection: teaching
 type: "Undergraduate course (Expected: Jan 2027)"
-permalink: /courses/ethics-in-ai/
+permalink: /teaching/ethics-in-ai/
 venue: "Universidad Simón Bolívar (USB), School of Computer Engineering (Escuela de Ingeniería de la Computación)"
 date: 2027-01-01
 location: "Caracas, Venezuela"
