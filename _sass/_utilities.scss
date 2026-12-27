@@ -54,7 +54,8 @@ body:hover .visually-hidden button {
   font-size: 1em;
   font-weight: bold;
   padding: 15px 23px 14px;
-  background: #fff;
+  background: $surface-black;
+  color: $text-color;
   z-index: 100000;
   text-decoration: none;
   box-shadow: 0 0 2px 2px rgba(0,0,0,.6);
@@ -196,8 +197,13 @@ body:hover .visually-hidden button {
 /* social icons*/
 
 .social-icons {
-  .fa {
-    color: #000;
+  .fa,
+  .fas,
+  .fab,
+  .far,
+  .fal,
+  .ai {
+    color: $text-color;
   }
 
   .fa-bluesky,
@@ -316,6 +322,34 @@ body:hover .visually-hidden button {
   .fa-xing-square {
     color: $xing-color;
   }
+
+  /* Keep all social/sidebar symbols electric pink on pitch black */
+  a i,
+  a .fa,
+  a .fas,
+  a .fab,
+  a .far,
+  a .fal,
+  a .ai,
+  li i,
+  li .fa,
+  li .fas,
+  li .fab,
+  li .far,
+  li .fal,
+  li .ai {
+    color: $text-color;
+  }
+
+  a:hover i,
+  a:hover .fa,
+  a:hover .fas,
+  a:hover .fab,
+  a:hover .far,
+  a:hover .fal,
+  a:hover .ai {
+    color: $link-color-hover;
+  }
 }
 
 
@@ -327,7 +361,7 @@ body:hover .visually-hidden button {
   position: relative;
   width: $navicon-width;
   height: $navicon-height;
-  background: #fff;
+  background: $electric-pink;
   margin: auto;
   -webkit-transition: 0.3s;
   transition: 0.3s;
@@ -339,7 +373,7 @@ body:hover .visually-hidden button {
     left: 0;
     width: $navicon-width;
     height: $navicon-height;
-    background: #fff;
+    background: $electric-pink;
     -webkit-transition: 0.3s;
     transition: 0.3s;
   }
@@ -404,8 +438,8 @@ body:hover .visually-hidden button {
   min-height: 20px;
   padding: 19px;
   margin-bottom: 20px;
-  background-color: #f5f5f5;
-  border: 1px solid #e3e3e3;
+  background-color: $surface-black;
+  border: 1px solid $border-color;
   border-radius: $border-radius;
   box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.05);
 }
@@ -427,7 +461,7 @@ body:hover .visually-hidden button {
     width: 100%;
     height: 100%;
     z-index: 999;
-    background-color: rgba(255, 255, 255, 0.85);
+    background-color: rgba(0, 0, 0, 0.85);
   }
 
   .modal {
@@ -445,7 +479,7 @@ body:hover .visually-hidden button {
   margin-top: -150px;
   min-height: 0;
   z-index: 9999;
-  background: #fff;
+  background: $surface-black;
   border: 1px solid $border-color;
   border-radius: $border-radius;
   box-shadow: $box-shadow;
@@ -471,12 +505,12 @@ body:hover .visually-hidden button {
    ========================================================================== */
 
 .footnote {
-  color: mix(#fff, $gray, 25%);
+  color: $electric-pink-bright;
   text-decoration: none;
 }
 
 .footnotes {
-  color: mix(#fff, $gray, 25%);
+  color: $electric-pink-bright;
 
   ol, li, p {
     margin-bottom: 0;
@@ -485,7 +519,7 @@ body:hover .visually-hidden button {
 }
 
 a.reversefootnote {
-  color: $gray;
+  color: $electric-pink;
   text-decoration: none;
 
   &:hover {

@@ -192,9 +192,9 @@
   list-style-type: none;
   border: 1px solid $border-color;
   border-radius: $border-radius;
-  background: #fff;
+  background: $surface-black;
   z-index: -1;
-  box-shadow: 0 0 10px rgba(#000, 0.25);
+  box-shadow: 0 0 10px rgba(#000, 0.5);
   cursor: default;
 
   @include breakpoint($large) {
@@ -233,7 +233,7 @@
     width: 0;
     border-style: solid;
     border-width: 0 10px 10px;
-    border-color: #fff transparent;
+    border-color: $surface-black transparent;
     z-index: 1;
 
     @include breakpoint($large) {
@@ -243,6 +243,17 @@
    
   li {
     white-space: nowrap;
+    color: $text-color;
+  }
+
+  i,
+  .ai,
+  .fa,
+  .fab,
+  .fas,
+  .far,
+  .fal {
+    color: $text-color;
   }
 
   a {
@@ -251,12 +262,23 @@
     padding-right: 5px;
     padding-top: 2px;
     padding-bottom: 2px;
-    color: inherit;
+    color: $text-color;
     font-size: $type-size-5;
     text-decoration: none;
 
     &:hover {
+      color: $link-color-hover;
       text-decoration: underline;
+
+      i,
+      .ai,
+      .fa,
+      .fab,
+      .fas,
+      .far,
+      .fal {
+        color: $link-color-hover;
+      }
     }
   }
 }

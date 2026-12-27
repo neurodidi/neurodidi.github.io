@@ -11,7 +11,7 @@
   display: inline-block;
   margin-bottom: 0.25em;
   padding: 0.5em 1em;
-  color: #fff !important;
+  color: $pitch-black !important;
   font-family: $sans-serif;
   font-size: $type-size-6;
   font-weight: bold;
@@ -23,7 +23,7 @@
   cursor: pointer;
 
   &:hover {
-    background-color: mix(white, #000, 20%);
+    background-color: $electric-pink-bright;
   }
 
   .icon {
@@ -48,20 +48,22 @@
   /* for dark backgrounds */
 
   &--inverse {
-    color: $gray !important;
-    border: 1px solid $light-gray !important; /* override*/
-    background-color: #fff;
+    color: $electric-pink !important;
+    border: 1px solid $electric-pink !important; /* override*/
+    background-color: $pitch-black;
 
     &:hover {
-      color: #fff !important;
-      border-color: $gray;
+      color: $pitch-black !important;
+      background-color: $electric-pink;
+      border-color: $electric-pink !important;
     }
   }
 
   /* light outline */
 
   &--light-outline {
-    border: 1px solid #fff !important; /* override*/
+    color: $electric-pink !important;
+    border: 1px solid $electric-pink !important; /* override*/
     background-color: transparent;
   }
 

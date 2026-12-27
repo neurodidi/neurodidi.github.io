@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Didi's sensational website"
+title                    : "neurodidi"
 tagline                  : "A place in which I share my personal, professional and academic interests :)"
 title_separator          : "-"
 name                     : &name "Didi Ramsaran Chin"
@@ -88,7 +88,7 @@ publication_category:
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : false
+future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false #change to true to add link to talkmap on talks page
 comments:
@@ -118,7 +118,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
   
 search                   : true
@@ -290,13 +290,6 @@ defaults:
       layout: talk
       author_profile: true
       share: true
-
----
-toc: true
-toc_label: "Contents"
-toc_icon: "cog"
----
-
 
 # Sass/SCSS
 sass:
