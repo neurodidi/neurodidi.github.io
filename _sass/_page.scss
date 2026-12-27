@@ -533,3 +533,52 @@
   margin: 0.5em 0 0;
   padding-left: 1.25em;
 }
+
+/*
+   Welcome hologram video
+   ========================================================================== */
+
+.welcome-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 1.5rem 0 2rem;
+  gap: 1.25rem;
+}
+
+.hologram-wrapper {
+  position: relative;
+  border-radius: 50%;
+  box-shadow: 0 0 25px rgba($electric-pink, 0.2);
+  padding: 10px;
+  background: transparent;
+  display: inline-block;
+}
+
+.hologram-video {
+  display: block;
+  mix-blend-mode: screen;
+  border-radius: 50%;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.welcome-intro {
+  h1 {
+    margin: 0;
+  }
+
+  .tagline {
+    font-size: 1.15rem;
+    color: $electric-pink;
+    font-weight: 500;
+    margin: 0.5rem 0 0.25rem;
+  }
+
+  .welcome-meta {
+    margin: 0;
+    font-size: $type-size-6;
+  }
+}

@@ -7,10 +7,28 @@ redirect_from:
   - /about.html
 ---
 
-# Didi Ramsaran Chin
+{% include base_path %}
 
-**Psychology × Computational Modeling × NeuroAI**  
-Caracas, Venezuela · `dramsaran [at] ucab [dot] edu [dot] ve`
+<div class="welcome-container">
+  <div class="hologram-wrapper">
+    <video
+      autoplay
+      loop
+      muted
+      playsinline
+      width="280"
+      height="280"
+      class="hologram-video">
+      <source src="{{ base_path }}/files/Tulip_Holo1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+  <div class="welcome-intro">
+    <h1>Didi Ramsaran Chin</h1>
+    <p class="tagline">Psychology × Computational Modeling × NeuroAI</p>
+    <p class="welcome-meta">Caracas, Venezuela · <code>dramsaran [at] ucab [dot] edu [dot] ve</code></p>
+  </div>
+</div>
 
 Hi, Didi here. I am a young aspiring scientist from Venezuela. I have a background in Psychology and I am currently pursuing an M.Sc. in Engineering. I teach AI, and hope to do more research in NeuroAI, Computational Neuroscience and Memory.
 
