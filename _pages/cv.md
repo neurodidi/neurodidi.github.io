@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-* English CV (PDF): updated for <a href="{{ base_path }}/files/Dic26_Didi_Academic_CV.pdf" target="_blank">Dic 2026</a>
+* English CV (PDF): updated for <a href="{{ base_path }}/files/Dic26_Didi_Academic_CV.pdf" target="_blank">Dic 2026</a> (usually the PDF is more up to date than this website).
 
 <div class="cv-controls" role="toolbar" aria-label="CV section filters">
   <button type="button" class="cv-btn is-active" data-cv-filter="all">All</button>
