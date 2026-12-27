@@ -401,3 +401,135 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+/*
+   Interactive CV
+   ========================================================================== */
+
+.cv-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  align-items: center;
+  margin: 1.5em 0 1.25em;
+}
+
+.cv-btn {
+  padding: 0.35em 0.8em;
+  font-family: $global-font-family;
+  font-size: $type-size-7;
+  color: $electric-pink;
+  background-color: $pitch-black;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  cursor: pointer;
+  transition: $global-transition;
+
+  &:hover,
+  &.is-active {
+    color: $pitch-black;
+    background-color: $electric-pink;
+    border-color: $electric-pink;
+  }
+
+  &--toggle {
+    margin-left: auto;
+    border-color: $electric-pink;
+  }
+}
+
+.cv-section {
+  margin-bottom: 0.85em;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  background-color: $surface-black;
+
+  summary {
+    padding: 0.75em 1em;
+    font-family: $header-font-family;
+    font-size: $type-size-5;
+    font-weight: bold;
+    color: $electric-pink;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &:after {
+      content: "+";
+      font-size: 1.15em;
+      color: $electric-pink-bright;
+    }
+
+    &:hover {
+      color: $electric-pink-bright;
+      background-color: mix($pitch-black, $electric-pink, 90%);
+    }
+  }
+
+  &[open] summary {
+    border-bottom: 1px solid $border-color;
+
+    &:after {
+      content: "−";
+    }
+  }
+}
+
+.cv-section__body {
+  padding: 1em 1.15em;
+  font-size: $type-size-6;
+
+  p:last-child,
+  ul:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.cv-item {
+  margin-bottom: 1.1em;
+  padding-bottom: 0.9em;
+  border-bottom: 1px dashed $border-color;
+
+  &:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+}
+
+.cv-item__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25em 1em;
+  align-items: baseline;
+}
+
+.cv-item__title {
+  font-weight: bold;
+  color: $electric-pink;
+}
+
+.cv-item__date {
+  font-size: $type-size-7;
+  color: $electric-pink-bright;
+  white-space: nowrap;
+}
+
+.cv-item__sub {
+  margin-top: 0.15em;
+  font-style: italic;
+  color: $electric-pink-bright;
+}
+
+.cv-item ul {
+  margin: 0.5em 0 0;
+  padding-left: 1.25em;
+}
