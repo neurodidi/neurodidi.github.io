@@ -14,7 +14,7 @@ Caracas, Venezuela · `dramsaran [at] ucab [dot] edu [dot] ve`
 
 I study how computational and mathematical methods—machine learning, dynamical systems, topology, and graph theory—uncover patterns in cognitive and neural phenomena. My secondary work focuses on Explainable AI (XAI), AI ethics, and building first-principles ML education in the era of generative AI.
 
-Currently, I am an M.Sc. student in **Systems Modeling and Simulation** at Universidad de Los Andes (ULA) and a **University Professor** teaching Machine Learning (`INFO-02020`) at Universidad Católica Andrés Bello (UCAB).
+Currently, I am an M.Sc. student in [**Systems Modeling and Simulation**](https://sites.google.com/ula.ve/ingenieria-pgmsim/inicio?authuser=0) at [Universidad de Los Andes (ULA)](https://www.ula.ve/) and a **University Professor** teaching Machine Learning (`INFO-02020`) at [Universidad Católica Andrés Bello (UCAB)](https://www.ucab.edu.ve/)'s [School of Computing Engineering](https://ingenieria.ucab.edu.ve/informatica/).
 
 ---
 <br>
