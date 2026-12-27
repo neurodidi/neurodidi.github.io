@@ -225,6 +225,12 @@
       }
     }
 
+    @media screen and (max-width: #{$medium - 1px}) {
+      li:not(.masthead__menu-item--lg) {
+        display: none;
+      }
+    }
+
     a {
       position: relative;
 
