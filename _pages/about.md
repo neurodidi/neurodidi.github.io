@@ -23,6 +23,7 @@ Hi, Didi here. I am a young aspiring scientist from Venezuela. I have a backgrou
 Feel free to reach out for collaborations, questions, or if you just want to chat!
 
 xoxo,
+<br>
 didi
 <br>
 
