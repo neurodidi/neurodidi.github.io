@@ -20,11 +20,11 @@ location: "Caracas, Venezuela"
 - **Recordings:** *(add link)*
 - **Syllabus:** *(add link)*
 - **Special Topics seminars:**
-<iframe
-  style="width: 100%; aspect-ratio: 16 / 9; border: 0;"
-  src="https://youtube.com/playlist?list=PLVBv3VyIe7io&si=UU8g1gN1X3d8w6oX"
-  title="YouTube playlist player"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-  referrerpolicy="strict-origin-when-cross-origin"
-  allowfullscreen>
+
+<iframe 
+style="width: 100%; aspect-ratio: 16 / 9; border: 0;"
+src="https://www.youtube.com/embed/videoseries?si=Ik7x01MJ5I_6NZet&amp;list=PLVBv3VyIe7io" 
+title="YouTube video player" 
+frameborder="0" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
 </iframe>
