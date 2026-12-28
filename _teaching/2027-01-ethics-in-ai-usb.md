@@ -8,7 +8,7 @@ date: 2027-01-01
 location: "Caracas, Venezuela"
 ---
 
-*Expected start: January 2027 — Caracas, Venezuela.*
+*Location: Caracas, Venezuela.*
 
 ## Course Overview
 - Establish a cross-cutting ethical analysis framework on the impact of artificial intelligence (AI) in academia and industry.
