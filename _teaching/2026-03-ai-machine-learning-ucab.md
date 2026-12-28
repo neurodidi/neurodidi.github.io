@@ -16,9 +16,8 @@ location: "Caracas, Venezuela"
 
 ## Materials & Links
 - **Repository:** *(add GitHub link)*
-- **Jupyter Notebooks:** *(add link)*
-- **Slides / Notes:** *(add link)*
-- **Videos / Recordings:** *(add link)*
+- **Notes:** *(add link)*
+- **Recordings:** *(add link)*
 - **Syllabus:** *(add link)*
 - **Special Topics seminars:**
 <iframe
