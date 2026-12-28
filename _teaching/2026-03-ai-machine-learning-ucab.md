@@ -23,7 +23,7 @@ location: "Caracas, Venezuela"
 - **Special Topics seminars:**
 <iframe
   style="width: 100%; aspect-ratio: 16 / 9; border: 0;"
-  src="https://www.youtube.com/embed/videoseries?list=PLVBv3VyIe7io"
+  src="https://youtube.com/playlist?list=PLVBv3VyIe7io&si=UU8g1gN1X3d8w6oX"
   title="YouTube playlist player"
   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
   referrerpolicy="strict-origin-when-cross-origin"
