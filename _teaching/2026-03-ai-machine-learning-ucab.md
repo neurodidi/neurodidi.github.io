@@ -20,3 +20,12 @@ location: "Caracas, Venezuela"
 - **Slides / Notes:** *(add link)*
 - **Videos / Recordings:** *(add link)*
 - **Syllabus:** *(add link)*
+- **Special Topics seminars:**
+<iframe
+  style="width: 100%; aspect-ratio: 16 / 9; border: 0;"
+  src="https://www.youtube.com/embed/videoseries?list=PLVBv3VyIe7io"
+  title="YouTube playlist player"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
