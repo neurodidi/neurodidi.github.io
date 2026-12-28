@@ -3,12 +3,12 @@ title: "INFO-02020: Artificial Intelligence: Machine Learning (Inteligencia Arti
 collection: teaching
 type: "Undergraduate course (Mar 2026 – Present)"
 permalink: /teaching/ai-machine-learning/
-venue: "Universidad Católica Andrés Bello (UCAB), School of Computing Engineering (Escuela de Ingeniería Informática)"
+venue: "Universidad Católica Andrés Bello (UCAB), School of Software Engineering (Escuela de Ingeniería Informática)"
 date: 2026-03-01
 location: "Caracas, Venezuela"
 ---
 
-*March 2026 – Present — Caracas, Venezuela.*
+*Location: Caracas, Venezuela.*
 
 ## Course Overview
 - Introduce students to the foundations and implementations of core machine learning (ML) methods, focusing on supervised learning and reinforcement learning.
